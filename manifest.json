@@ -1,0 +1,22 @@
+{
+    "name": "Company Phishing Defense System",
+    "version": "1.0",
+    "manifest_version": 3,
+    "description": "AI-powered phishing detection and email security analysis using company's advanced machine learning technology.",
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Company Phishing Defense"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "http://localhost/*",
+        "https://localhost/*"
+    ],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    }
+}

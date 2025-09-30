@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <div class="center">
+        <h3>Company Phishing Analysis System</h3>
+        
+        <!-- Tab Navigation -->
+        <div class="tab-navigation">
+            <button class="tab-btn active" data-tab="email-tab">Email Analysis</button>
+            <button class="tab-btn" data-tab="manual-tab">Manual Analysis</button>
+        </div>
+        
+        <!-- Email Analysis Tab -->
+        <div id="email-tab" class="tab-content active">
+            <p>Extract and analyze URLs from emails using AI-powered security analysis</p>
+            
+            <div class="button-group">
+                <button id="scrapeEmails" class="primary-btn">Scrape URLs</button>
+                <button id="analyzeUrls" class="secondary-btn" style="display: none;">Analyze URLs</button>
+            </div>
+            
+            <div id="messageArea" class="message-area"></div>
+            
+            <div class="section">
+                <h4>Found URLs:</h4>
+                <ul id="emailList"></ul>
+            </div>
+            
+            <div id="analysisResults" class="analysis-results"></div>
+        </div>
+        
+        <!-- Manual Analysis Tab -->
+        <div id="manual-tab" class="tab-content">
+            <p>Manually analyze URLs or upload screenshots for advanced AI classification</p>
+            
+            <div class="manual-input-section">
+                <div class="input-group">
+                    <label for="manualUrl">Enter URL to analyze:</label>
+                    <input type="url" id="manualUrl" placeholder="https://example.com" class="url-input">
+                    <button id="analyzeManualUrl" class="primary-btn">Analyze URL</button>
+                </div>
+            </div>
+            
+            <div id="manualMessageArea" class="message-area"></div>
+            <div id="manualResults" class="analysis-results"></div>
+        </div>
+        
+        <script src="popup.js"></script>
+    </div>
+</body>
+</html>

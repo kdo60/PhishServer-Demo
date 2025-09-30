@@ -1,0 +1,10 @@
+python-dotenv
+playwright
+ImageHash
+transformers
+qwen_vl_utils
+torch
+torchvision
+flask
+flask_cors
+accelerate
